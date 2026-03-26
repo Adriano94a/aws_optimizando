@@ -110,3 +110,6 @@ Otimização automática sem intervenção manual
 ---
 
 ## 📂 Estrutura do Projeto
+
+A organização do projeto foi pensada para simular um ambiente real de consultoria em cloud, separando documentação, evidências e entregáveis.
+
